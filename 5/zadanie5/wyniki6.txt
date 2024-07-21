@@ -1,0 +1,11 @@
+zadanie 3
+1999 1997
+1721 1723
+1481 1483
+809 811
+liczba par blizniaczych liczb pierwszych 4
+zadanie 1
+236
+zadanie 2
+najmniejsza 73
+najwieksza 29881

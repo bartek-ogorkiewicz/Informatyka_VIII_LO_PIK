@@ -1,0 +1,8 @@
+zadanie 1
+139
+zadanie 2
+1404
+zadanie 3
+Najwieksza suma cyfr wiersza 88
+Suma rowna 35 4
+W ilu wierszach najwieksza suma 2

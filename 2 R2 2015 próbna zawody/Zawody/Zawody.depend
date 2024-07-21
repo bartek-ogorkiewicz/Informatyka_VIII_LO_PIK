@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1712565080 source:e:\2 r2 2015 próbna zawody\zawody\main.cpp
+	<iostream>
+	<fstream>
+
