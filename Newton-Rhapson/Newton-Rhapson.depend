@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1710282668 source:e:\newton-rhapson\main.cpp
+	<iostream>
+	<cmath>
+	<iomanip>
+

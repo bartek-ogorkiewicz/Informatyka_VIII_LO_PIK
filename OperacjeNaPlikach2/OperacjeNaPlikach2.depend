@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1702843110 source:e:\operacjenaplikach2\main.cpp
+	<iostream>
+	<fstream>
+
