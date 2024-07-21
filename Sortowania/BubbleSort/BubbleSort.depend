@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1709484302 source:e:\przygotowaniasprawdzian\sortowania\bubblesort\main.cpp
+	<iostream>
+	<ctime>
+

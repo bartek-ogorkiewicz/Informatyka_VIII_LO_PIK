@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1709392396 source:e:\przygotowaniasprawdzian\czynniki_srednia_potegi\programy\main.cpp
+	<iostream>
+
+1709393722 source:e:\przygotowaniasprawdzian\czynnikipierwsze\programy\main.cpp
+	<iostream>
+	<cmath>
+

@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1709423566 source:e:\przygotowaniasprawdzian\losowanie\losowanie-optymalnie\main.cpp
+	<iostream>
+	<ctime>
+
