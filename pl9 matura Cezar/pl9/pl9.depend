@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1705448246 source:e:\pl9 matura cezar\pl9\main.cpp
+	<iostream>
+	<fstream>
+	<cmath>
+

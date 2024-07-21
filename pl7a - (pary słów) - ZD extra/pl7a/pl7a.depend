@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1705238648 source:e:\pl7a - (pary s³ów) - zd extra\pl7a\main.cpp
+	<iostream>
+	<fstream>
+
