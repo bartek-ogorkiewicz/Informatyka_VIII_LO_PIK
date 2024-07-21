@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1698611688 source:f:\cf4a\main.cpp
+	<iostream>
+	<ctime>
+	<conio.h>
+
