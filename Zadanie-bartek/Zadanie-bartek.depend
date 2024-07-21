@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1701635826 source:e:\zadanie-bartek\main.cpp
+	<iostream>
+	<ctime>
+

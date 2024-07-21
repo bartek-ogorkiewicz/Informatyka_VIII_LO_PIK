@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1703022698 source:e:\Œrednia\main.cpp
+	<iostream>
+	<fstream>
+
