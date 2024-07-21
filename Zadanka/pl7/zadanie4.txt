@@ -1,0 +1,28 @@
+Liczb parzystych jest: 495
+Liczba ktorych cyfry tworza ciag rosnacy: 
+2389
+23567
+123456789
+3468
+Najwieksza: 187869866 Najmniejsza: 8
+Liczb parzystych jest: 495
+Liczba ktorych cyfry tworza ciag rosnacy: 
+2389
+23567
+123456789
+3468
+Najwieksza: 59 Najmniejsza: 2
+Liczb parzystych jest: 495
+Liczba ktorych cyfry tworza ciag rosnacy: 
+2389
+23567
+123456789
+3468
+Najwieksza: 59 Najmniejsza: 2
+Liczb parzystych jest: 495
+Liczba ktorych cyfry tworza ciag rosnacy: 
+2389
+23567
+123456789
+3468
+Najwieksza: 59 Najmniejsza: 2

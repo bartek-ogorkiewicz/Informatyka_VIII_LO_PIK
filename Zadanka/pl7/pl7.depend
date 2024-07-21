@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1704221226 source:e:\pl7\main.cpp
+	<iostream>
+	<fstream>
+
