@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1702853170 source:e:\pary_liczb\main.cpp
+	<iostream>
+	<fstream>
+

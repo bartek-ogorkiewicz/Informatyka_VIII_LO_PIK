@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1715814076 source:e:\pi\main.cpp
+	<iostream>
+	<vector>
+	<fstream>
+

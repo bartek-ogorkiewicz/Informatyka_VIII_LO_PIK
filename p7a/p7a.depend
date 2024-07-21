@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1696957774 source:f:\p7a\main.cpp
+	<iostream>
+	<ctime>
+	<iostream>
+	<stdlib.h>
+	<time.h>
+

@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1697406452 source:f:\p7c2\main.cpp
+	<iostream>
+	<ctime>
+
