@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1700958060 source:f:\kartkowka\main.cpp
+	<iostream>
+	<ctime>
+

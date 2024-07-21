@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1698184564 source:f:\insertionsort-funkcja\main.cpp
+	<iostream>
+	<ctime>
+

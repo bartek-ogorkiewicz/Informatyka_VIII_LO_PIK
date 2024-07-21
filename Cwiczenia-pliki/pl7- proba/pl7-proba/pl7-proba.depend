@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1704838322 source:e:\cwiczenia-pliki\pl7- proba\pl7-proba\main.cpp
+	<iostream>
+	<fstream>
+
