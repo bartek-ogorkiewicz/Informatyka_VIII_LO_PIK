@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1698181872 source:f:\referencje\main.cpp
+	<iostream>
+	<ctime>
+

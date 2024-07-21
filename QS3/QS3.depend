@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1712698398 source:e:\qs3\main.cpp
+	<iostream>
+	<ctime>
+
